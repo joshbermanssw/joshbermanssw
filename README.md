@@ -32,7 +32,10 @@ solving real problems, refining systems, and constantly learning new tech along 
 
 ## 📊 GitHub Stats:
 
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=joshbermanssw&show_icons=true&theme=dark&include_all_commits=true)
+
 ![Top Languages](./profile/top-langs.svg)
+
 
 
 
