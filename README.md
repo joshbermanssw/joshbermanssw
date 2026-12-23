@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Josh 👋</h1>
 <h3 align="center">
-  SSW Software Engineer I
+  SSW Software Engineer II
 </h3>
 <p align="center">
   <b>Fullstack Software Engineer, specializing in Web Development and AI</b>
